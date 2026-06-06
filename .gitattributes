@@ -1,0 +1,27 @@
+* text=auto
+
+# Unity text assets
+*.cs text diff=csharp
+*.shader text
+*.shadergraph text
+*.mat text
+*.meta text
+*.prefab text
+*.unity text
+*.asset text
+*.inputactions text
+*.json text
+
+# Common binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.tga binary
+*.psd binary
+*.fbx binary
+*.ttf binary
+*.otf binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
